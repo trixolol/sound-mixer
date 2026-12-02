@@ -1,0 +1,7 @@
+/target
+*.pdb
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+SF-SYMBOLS4.TTF
